@@ -1,40 +1,39 @@
-CodeAlpha Task Automation with python scripts
+CodeAlpha - Task Automation with Python Scripts
 
 Project Overview
 
-This project is developed as part of the CodeAlpha Python Internship. It is a Python-based file automation project that automatically organizes JPG files into a separate folder.
+This project is a Python-based File Automation System developed as part of the CodeAlpha Internship.
+
+The program automatically identifies JPG image files from a source folder and moves them to a separate destination folder. It also generates a log file to record the automation process.
 
 Features
 
-- Automatically identifies JPG files.
-- Moves JPG files into the destination folder.
-- Counts successfully moved files.
-- Tracks failed file movements.
-- Generates an automation log report.
-- Displays the automation summary.
+- Automatically detects JPG image files.
+- Moves JPG files from the source folder to the destination folder.
+- Creates a destination folder if it does not exist.
+- Handles file movement errors.
+- Generates an automation log file.
+- Displays the total number of files moved and failed.
 
 Technologies Used
 
 - Python 3
 - Visual Studio Code
-
-Project Structure
-
-CodeAlpha_TaskAutomation/
-│
-├── Automation.py
-├── automation_log.txt
-├── Source_Folder/
-└── JPG_Files/
+- Python OS and Shutil Modules
+- Logging Module
 
 How to Run
 
-1. Install Python on your computer.
-2. Open the project folder in VS Code.
+1. Install Python 3 on your system.
+2. Open the project in Visual Studio Code.
 3. Open the terminal.
 4. Run the following command:
 
-py Automation.py
+python Automation.py
+
+5. The program will automatically process the JPG files.
+6. Check the destination folder for the moved images.
+7. Check "automation_log.txt" for the execution details.
 
 Output
 
@@ -43,13 +42,16 @@ The program displays:
 - Total JPG files found.
 - Successfully moved files.
 - Failed files.
-- List of moved files.
 - Automation completion message.
 
-The automation report is saved in "automation_log.txt".
+Project Details
+
+Project Name: Task Automation with Python Scripts
+
+Internship: CodeAlpha Internship
+
+Programming Language: Python
 
 Conclusion
 
-This project demonstrates how Python can be used to automate file organization and reduce manual work.
-
-Developed as part of CodeAlpha Python Internship.
+This project demonstrates how Python can automate file management tasks, reduce manual work, and organize files efficiently.
